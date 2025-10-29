@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayindé Shop Express - Mode & Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- En-tête / Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-shopping-bag text-blue-600 text-2xl"></i>
+                    <h1 class="text-2xl font-bold text-gray-800">Ayindé Shop Express</h1>
+                </div>
+                
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="text-gray-700 hover:text-blue-600 transition font-medium">Accueil</a>
+                    <a href="#catalogue" class="text-gray-700 hover:text-blue-600 transition font-medium">Catalogue</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition font-medium">Contact</a>
+                    <a href="#apropos" class="text-gray-700 hover:text-blue-600 transition font-medium">À propos</a>
+                    <a href="admin.html" class="text-blue-600 hover:text-blue-800 transition font-medium">
+                        <i class="fas fa-user-shield"></i> Admin
+                    </a>
+                </div>
+
+                <!-- Menu Mobile Toggle -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Menu Mobile -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="#accueil" class="block text-gray-700 hover:text-blue-600 transition font-medium">Accueil</a>
+                <a href="#catalogue" class="block text-gray-700 hover:text-blue-600 transition font-medium">Catalogue</a>
+                <a href="#contact" class="block text-gray-700 hover:text-blue-600 transition font-medium">Contact</a>
+                <a href="#apropos" class="block text-gray-700 hover:text-blue-600 transition font-medium">À propos</a>
+                <a href="admin.html" class="block text-blue-600 hover:text-blue-800 transition font-medium">
+                    <i class="fas fa-user-shield"></i> Admin
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Bannière Principale -->
+    <section id="accueil" class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Habille-toi avec style</h2>
+            <p class="text-xl md:text-2xl mb-8">Commande ce que tu veux, quand tu veux.</p>
+            <a href="#catalogue" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition inline-block">
+                <i class="fas fa-shopping-cart mr-2"></i>Découvrir nos produits
+            </a>
+        </div>
+    </section>
+
+    <!-- Barre de Recherche et Filtres -->
+    <section class="container mx-auto px-4 py-8">
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <div class="flex flex-col md:flex-row gap-4">
+                <!-- Recherche -->
+                <div class="flex-1">
+                    <div class="relative">
+                        <input type="text" id="searchInput" placeholder="Rechercher un produit..." 
+                               class="w-full px-4 py-3 pl-10 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <i class="fas fa-search absolute left-3 top-4 text-gray-400"></i>
+                    </div>
+                </div>
+                
+                <!-- Filtre Catégorie -->
+                <div class="md:w-64">
+                    <select id="categoryFilter" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">Toutes catégories</option>
+                        <option value="T-shirts">T-shirts</option>
+                        <option value="Jeans">Jeans</option>
+                        <option value="Chaussures">Chaussures</option>
+                        <option value="Accessoires">Accessoires</option>
+                        <option value="Autres">Autres</option>
+                    </select>
+                </div>
+
+                <!-- Tri Prix -->
+                <div class="md:w-48">
+                    <select id="priceSort" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">Trier par prix</option>
+                        <option value="asc">Prix croissant</option>
+                        <option value="desc">Prix décroissant</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Nouveautés -->
+    <section class="container mx-auto px-4 py-8" id="nouveautes">
+        <h3 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+            <i class="fas fa-star text-yellow-500 mr-3"></i>Nouveautés & Tendances
+        </h3>
+        <div id="featuredProducts" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Les produits mis en avant seront affichés ici -->
+        </div>
+    </section>
+
+    <!-- Catalogue des Produits -->
+    <section id="catalogue" class="container mx-auto px-4 py-8">
+        <h3 class="text-3xl font-bold text-gray-800 mb-6">Notre Catalogue</h3>
+        <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Les produits seront chargés dynamiquement ici -->
+        </div>
+        
+        <!-- Message si aucun produit -->
+        <div id="noProducts" class="hidden text-center py-12">
+            <i class="fas fa-box-open text-gray-400 text-6xl mb-4"></i>
+            <p class="text-gray-600 text-xl">Aucun produit trouvé</p>
+        </div>
+    </section>
+
+    <!-- Section Contact & Demande Personnalisée -->
+    <section id="contact" class="bg-white py-16">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-gray-800 mb-8 text-center">Contactez-nous</h3>
+            
+            <div class="max-w-2xl mx-auto bg-gray-50 rounded-lg shadow-lg p-8">
+                <form id="contactForm">
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-user mr-2"></i>Votre nom
+                        </label>
+                        <input type="text" id="customerName" required
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                               placeholder="Entrez votre nom">
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">
+                            <i class="fab fa-whatsapp mr-2"></i>Numéro WhatsApp
+                        </label>
+                        <input type="tel" id="customerWhatsapp" required
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                               placeholder="+225 XX XX XX XX XX">
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-comment mr-2"></i>Message
+                        </label>
+                        <textarea id="customerMessage" rows="4" required
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                  placeholder="Votre message..."></textarea>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-search mr-2"></i>Vous cherchez quelque chose de spécifique ?
+                        </label>
+                        <textarea id="customRequest" rows="3"
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                  placeholder="Exemple : Je cherche une chemise blanche taille M..."></textarea>
+                        <p class="text-sm text-gray-500 mt-2">Si vous ne trouvez pas ce que vous cherchez, décrivez-le ici !</p>
+                    </div>
+
+                    <button type="submit" 
+                            class="w-full bg-blue-600 text-white px-6 py-4 rounded-lg font-semibold hover:bg-blue-700 transition">
+                        <i class="fas fa-paper-plane mr-2"></i>Envoyer la demande
+                    </button>
+                </form>
+
+                <div id="formMessage" class="mt-4 hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+    <section id="apropos" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h3 class="text-3xl font-bold text-gray-800 mb-6">À Propos</h3>
+                <p class="text-gray-600 text-lg mb-6">
+                    <strong>Ayindé Shop Express</strong> est votre destination mode en ligne pour des vêtements stylés et tendances. 
+                    Nous proposons une sélection variée de t-shirts, jeans, chaussures et accessoires pour tous les styles.
+                </p>
+                <p class="text-gray-600 text-lg mb-8">
+                    Notre mission : vous offrir des produits de qualité, livrés rapidement, avec un service client exceptionnel. 
+                    Commandez facilement via WhatsApp et recevez vos articles préférés où que vous soyez !
+                </p>
+                
+                <!-- Bouton WhatsApp -->
+                <a href="https://wa.me/22943746746?text=Bonjour%20Ayind%C3%A9%20Shop%20Express%20!" 
+                   target="_blank"
+                   class="inline-block bg-green-500 text-white px-8 py-4 rounded-full font-semibold hover:bg-green-600 transition">
+                    <i class="fab fa-whatsapp mr-2 text-2xl"></i>Commander sur WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="mb-4 md:mb-0">© 2025 Ayindé Shop Express - Tous droits réservés</p>
+                <div class="flex space-x-6">
+                    <a href="https://wa.me/22943746746" target="_blank" class="hover:text-green-400 transition">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="hover:text-pink-400 transition">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="hover:text-blue-400 transition">
+                        <i class="fab fa-facebook text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║         AYINDÉ SHOP EXPRESS - ACCÈS ADMINISTRATEUR        ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+
+📌 URL ADMIN : admin.html
+
+🔐 IDENTIFIANTS DE CONNEXION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    Nom d'utilisateur : admin
+    Mot de passe      : admin123
+
+
+⚠️  IMPORTANT - SÉCURITÉ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    • Ce mot de passe est un mot de passe PAR DÉFAUT
+    • Changez-le dès votre première connexion
+    • Ne le partagez JAMAIS avec personne
+    • Ces identifiants donnent un accès TOTAL à votre boutique
+
+
+📱 NUMÉRO WHATSAPP À CONFIGURER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    Par défaut : +225 07 00 00 00 00
+    
+    ⚙️  À modifier dans : js/main.js (ligne 2)
+    
+    Remplacez :
+    const WHATSAPP_NUMBER = '2250700000000';
+    
+    Par votre numéro :
+    const WHATSAPP_NUMBER = 'VOTRE_NUMERO';
+
+
+🎯 FONCTIONNALITÉS ADMIN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    ✅ Ajouter des produits (photo, nom, prix, catégorie)
+    ✅ Modifier des produits existants
+    ✅ Supprimer des produits
+    ✅ Mettre en avant des produits (nouveautés)
+    ✅ Consulter les demandes clients
+    ✅ Gérer le statut des demandes
+    ✅ Contacter les clients via WhatsApp
+
+
+📊 PRODUITS D'EXEMPLE INCLUS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    6 produits d'exemple sont déjà présents :
+    
+    • T-shirt Premium Noir        (8 500 FCFA)  ⭐ Nouveauté
+    • Jean Slim Bleu              (15 000 FCFA) ⭐ Nouveauté
+    • Baskets Sport               (22 000 FCFA)
+    • Casquette Urban             (5 000 FCFA)  ⭐ Nouveauté
+    • T-shirt Blanc Classique     (7 000 FCFA)
+    • Jean Noir Déchiré           (18 000 FCFA)
+    
+    Vous pouvez les modifier ou les supprimer comme vous voulez !
+
+
+🚀 DÉMARRAGE RAPIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    1. Ouvrez admin.html
+    2. Connectez-vous avec les identifiants ci-dessus
+    3. Ajoutez vos propres produits
+    4. Configurez votre numéro WhatsApp
+    5. Publiez votre site via l'onglet "Publish"
+
+
+📚 DOCUMENTATION COMPLÈTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    README.md            → Fonctionnalités et technologies
+    GUIDE_DEMARRAGE.md   → Guide pas à pas pour débutants
+    config.md            → Personnalisation avancée
+
+
+💡 BESOIN D'AIDE ?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    Consultez le GUIDE_DEMARRAGE.md pour un tutoriel complet !
+
+
+═══════════════════════════════════════════════════════════
+
+Bonne chance avec Ayindé Shop Express ! 🛍️✨
+
+═══════════════════════════════════════════════════════════
